@@ -1,8 +1,8 @@
 {
   "app": "fechacaixa",
-  "versao": "0.9.4",
-  "arquivo": "fechacaixa-0.9.4.akpkg",
-  "tamanho": 1796782,
-  "sha512": "83d007786ed4a53a9bcd6700f13c0f8aeb5c37661b6ea0fde1aaf251820b65d974a5b1a4d1546575ed3b5e23365cd6b75901af65f31ee88fa362293566a946f1",
-  "assinatura": "ec56990031699c142d975823a379b11807d3acbb30c415e75c2caa5fbd9f527dc59a059be1be1aca7487eef620563118aa915ae467166242c9d0d1072c9fac0f"
+  "versao": "0.9.6",
+  "arquivo": "fechacaixa-0.9.6.akpkg",
+  "tamanho": 1797308,
+  "sha512": "7e57714668fc3729b6565605047cc446c5cc8744f7a42a59f748ae0e6f33c54dd73c0a22efd9cb457c3080c5438efa77775454db4f35dd2ee3f66048bbf6a5ef",
+  "assinatura": "91d73d99b1361faf44a9b93dc685e22a306174f52a7d33dc66bbdb29ba14747f998bf8d42119d93b099264d840faafeadab9abf94f54a017fc98720ecac8cc0d"
 }
