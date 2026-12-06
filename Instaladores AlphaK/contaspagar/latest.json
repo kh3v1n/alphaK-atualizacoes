@@ -2,7 +2,7 @@
   "app": "contaspagar",
   "versao": "1.1.4",
   "arquivo": "contaspagar-1.1.4.akpkg",
-  "tamanho": 1639483,
-  "sha512": "f1dfa1f3db57b996e50f6f640cb0736b9df2e05729b3cac218f54e8bbcc48d95551255e678e04934d1e7a3ecdb5af0f34edb930a0016a25ce1e85fb995efabe8",
-  "assinatura": "6bffb40c227236cbc02ef91a7e80bdcd9afdddaa6facd52681e73d04c1a309bb028a9b6e9fd057376a32385f6817d7b76f71ba428e214d2411f2d63a4a43e20b"
+  "tamanho": 1642801,
+  "sha512": "fd680f9df8921a6fe7fc015c16499cad9cab5ded9fca5207cbb30c78c5f8242fcc89cc953cf8493290c61d393f309a1b5585f54d12abe00def3ce30dc99be932",
+  "assinatura": "1d3d286a0f70197597d35f047b4a010bce56d07610ce52ecf4b8520e7a9dc859d1e11fcc86f9d03101d8962ad0eff4d8757eb2151c6bba26db0056dc104fd405"
 }
