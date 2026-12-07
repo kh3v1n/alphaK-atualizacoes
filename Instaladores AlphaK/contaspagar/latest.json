@@ -1,8 +1,8 @@
 {
   "app": "contaspagar",
-  "versao": "1.1.7",
-  "arquivo": "contaspagar-1.1.7.akpkg",
+  "versao": "1.1.8",
+  "arquivo": "contaspagar-1.1.8.akpkg",
   "tamanho": 1642792,
-  "sha512": "a3fd62090f379c8b7103c382c0b6160b6d8ff86b6ce1a67085b7a13aa42f91ea52a007c290491570401d3fddd1e2171bf0ee3fbdc8fdf8e9771a951866597bb9",
-  "assinatura": "c7edbd9c311c039eb2045ba170ee8ddf354b3737601d377296886e7bb6c5d8269c9de65d1531f52d140f5f5b83b9a09bd4f8d8de7c68ebcd2c2118ac12238b06"
+  "sha512": "f05c389b8a98bd17b27e088e06adf0e14cef8556c2a2943d9540660ef0bc1f0860e05dffac20cea6639a85060db73cdbd74d3ec756cf05be84c0fdf3aad7d113",
+  "assinatura": "322715e88bc11eb17fc7ee2b34285a751dad47d7be7f149240e77c6ef378fde3d9edff568024041bf23123a0569753f734062317e2c83b6dd5f0bdeaab99810e"
 }
