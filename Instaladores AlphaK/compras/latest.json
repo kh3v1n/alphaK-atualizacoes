@@ -1,8 +1,8 @@
 {
   "app": "compras",
-  "versao": "0.5.13",
-  "arquivo": "compras-0.5.13.akpkg",
-  "tamanho": 1774228,
-  "sha512": "fa03a43a00d1ad7dbb978f89e891d8c16f0d89211f60ad506e8a57d1bb485bcaadf3e3b8443cb60deb573f7bcb42885b4cc274aaefc184077e89c84abbc4a0a6",
-  "assinatura": "9def6a7ce85a77393c6682bd2b1e2638fc7567e5fc954a5468b9b62604e74605bb830b4063e382b9cfca9933908c066fdb4dfaa75438b573c0db1b918e3c3808"
+  "versao": "0.5.17",
+  "arquivo": "compras-0.5.17.akpkg",
+  "tamanho": 1775768,
+  "sha512": "81e4cea4352b1ef925ec767372e1c9c505a6853be5603ad550a38d1950ca535ccdb8e7415f2cbbbbb31bfe31a9f8aa80939c1e6e3f8576eed34be6f564ed53b4",
+  "assinatura": "ed9fa9382b5cd757109d40d8a45c6599ead580985aa5a421e339c770e675d858762e71b10d2cd2a951dc78b9b1b89687e3d24b0a4b384b716eea899f53283c01"
 }
