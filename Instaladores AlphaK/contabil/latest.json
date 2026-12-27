@@ -1,0 +1,8 @@
+{
+  "app": "contabil",
+  "versao": "1.1.0",
+  "arquivo": "contabil-1.1.0.akpkg",
+  "tamanho": 1660202,
+  "sha512": "ed28608069cbade5d0b1a3d8a4569748ef64607e05b079672cc95401764c4a4e87522e6034068228682a2aa8aa46c8561fb988a767b4d32b47a732efbfaee092",
+  "assinatura": "eb8e2ecf87a84ea233aafd2799f654b51765d8d6e76b5773e47acfaeef0359e7f127bf7388e0a0128ecf76f8b77ebb83f723711dea905f8787e04cb90cbf4607"
+}
