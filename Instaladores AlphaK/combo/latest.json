@@ -1,8 +1,8 @@
 {
   "app": "combo",
-  "versao": "0.9.7",
-  "arquivo": "combo-0.9.7.akpkg",
-  "tamanho": 1974710,
-  "sha512": "d635d9f65069329e9a96830f07bacb5061da7619fe63666ba26fa63f6b35c38bb32d5cab720fd72fdb2d2baa32c02e4d9f390ef28f580b4b8ad174b89de0a9e9",
-  "assinatura": "83950e57e35e5d842d45d971100a86e3a680d291ddebbedf5aa75b41e1b8c636b4cfe1873431ae07474efce7b7b972f187ad68778c5078b4a362a09c01bfd60f"
+  "versao": "0.9.8",
+  "arquivo": "combo-0.9.8.akpkg",
+  "tamanho": 1976642,
+  "sha512": "51b30040d7cbb0a9f500ababb91f2bca8e7b3ff8591b409d2812e99cb8dcccbc3356b329d63a18d40b814ba33c86daec4ef56aae77d926d25d7dfae3d86f96bf",
+  "assinatura": "8b1e9c7ad417a317d84180584a280df78fd6ad3f2858c89c6466584cd58325cf7a0b1702475b1c8df40d6591f01e1569cf40d4f15d072d3183cee3770d6c6700"
 }
